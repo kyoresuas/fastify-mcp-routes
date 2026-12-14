@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/node": "2.1.2",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "fastify-plugin": "^6.0.1"
   },
   "peerDependencies": {
